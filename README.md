@@ -1,5 +1,3 @@
-# mi-primer-repo
-My first steps in web development
 # Mi primer repositorio 🚀
 
 Hola, soy estudiante de Ingeniería de Sistemas y estoy iniciando mi camino
